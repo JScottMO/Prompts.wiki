@@ -1,0 +1,23 @@
+### Monday Oct 16
+Today we will be exploring how to create a syllabus for Prof C's spring course: 4710
+We will use the [Ai for Education Prompt library](https://www.aiforeducation.io/prompt-library) to get started to help. 
+
+Before we get started, we'll review Prof C's Rules for Using Generative AI. 
+
+### Web Oct 18
+
+
+
+
+
+
+### Thursday Oct 12 and Friday 13th
+In this session, we explored Claude.ai
+
+
+
+
+Sources: 
+
+https://vqaa.medium.com/course-writing-prompts-revolutionize-your-course-creation-dae843dda4da
+
