@@ -1,5 +1,7 @@
 Background
 
+Typically the way an image generator works is to have two AIs working together. One is trained to generate images and then other is the discriminator, or judge of how good the work is. Think of it like 
+
 
 Accounts 
 -Free?
