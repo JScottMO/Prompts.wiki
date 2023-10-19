@@ -1,7 +1,12 @@
-Welcome to this repository of tips, ideas and guidance for using generative AI. We are all newbies here, so please expect to see a lot of changes. 
+Repository of tips, ideas and guidance for using generative AI. 
+"Completed" Resources
 
-Use the sidebar to navigate to various sections for now and please let me know what I should add or change!
 
-Thanks, 
+Draft Resources
 
-Prof C
+
+
+Misc Files. 
+
+
+-Prof C
