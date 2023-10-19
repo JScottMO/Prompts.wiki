@@ -1,14 +1,15 @@
-# Repository of tips, ideas and guidance for using generative AI. 
+Prof C's repository of tips, ideas and guidance for using generative AI. 
 
-***
-"Completed" Resources
-
-
+"Completed" Pages
+* [Rules for using Generative AI](https://github.com/JScottMO/Prompts/wiki/Rules-for-using-Generative-AI)
 ***
 
-Draft Resources
-
-
+In Progress Pages
+* [Newbies User Guide(s)-How tos for various systems](https://github.com/JScottMO/Prompts/wiki/Newbies-User-Guide(s))
+* Newbies Application Guide(s)-Tips for industries/fields
+* [Generative AI FAQ](https://github.com/JScottMO/Prompts/wiki/Generative-AI-FAQ)
+* Reference Library (Scholarly articles)
+* Wild Examples (Wild stuff that people are using this tech for). 
 
 ***
 
