@@ -1,5 +1,7 @@
 
 
+## Claude.ai
+
 Background
 
 
@@ -10,3 +12,7 @@ Basic usage
 
 -File uploads! 
 --very easy to upload files, up to 5  
+
+
+## MidJourney
+
