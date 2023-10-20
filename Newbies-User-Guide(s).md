@@ -1,20 +1,22 @@
+Systems are listed in alphabetical order. 
+
 ## Claude.ai
 
-Background
+<ins>Background</ins>
 * Constitutional AI. Tries to limit the AI's ability to generate bad or harmful information before/during training rather than police the output (although they do to that). 
 * Founded by one of the former members of the OpenAI Team (the company behind ChatGPT). 
 * Free signup just requires an email. Free accounts are limited in terms of the amount of daily processing and might be unavailable during times of heavy usage. sign up at [claude.ai] (https://claude.ai/)
 * Pro accounts are also available, current advantages and pricing can be found [here.] (https://support.anthropic.com/en/collections/5953830-claude-pro)
 * Interesting Features include: 
-** Ability to upload up to 5 files in common formats, or a very large file (about 70K words). 
-** Integration with [Slack](https://www.anthropic.com/claude-in-slack). 
+    * Ability to upload up to 5 files in common formats, or a very large file (about 70K words).
+    * Integration with [Slack](https://www.anthropic.com/claude-in-slack). 
 
-Basic usage
+<ins>Basic usage</ins>
 * Start a new conversation via the "AI" icon in the top left corner.
 * always start a new conversation when you have a new topic, otherwise Claude will try to read the thread (including any files you have updated) to understand the context. 
 * You can also ask multiple questions at the same time to speed up the process. 
 
-More Information:
+</ins>More Information</ins>
 
 
 
