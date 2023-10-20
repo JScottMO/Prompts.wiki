@@ -1,16 +1,19 @@
-What is AI? 
+### What is AI? 
 
-What is Generative AI / ChatGPT
+**More information: **
+* [The History of Artificial Intelligence](https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/)
+
+### What is Generative AI / ChatGPT
 
 Generative AI is a term that for any AI that generates an output, for example, text, images, video or audio. While generative is a much more complex system than a simply classifier and 
 
 
-What is a Large Language Model or LLM? 
+### What is a Large Language Model or LLM? 
 
 
 
 
-Why does ChatGPT "make up" stuff? 
+### Why does ChatGPT "make up" stuff? 
 
 
 **Why are Large Language Models bad at Math?**
