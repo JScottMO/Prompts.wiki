@@ -1,6 +1,6 @@
 ### What is AI? 
 
-**More information: **
+**More information**
 * [The History of Artificial Intelligence](https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/)
 
 ### What is Generative AI / ChatGPT
