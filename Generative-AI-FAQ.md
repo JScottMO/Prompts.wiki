@@ -32,3 +32,10 @@ LLMs are not good at complex math (or at least can't be trusted) because the way
 
 <int> More Information </int>
 
+
+### How can you use ChatGPT to make Alt Tags for your images/photos? 
+
+<int> Prompts to Try </int>
+
+
+<int> More Information </int>
