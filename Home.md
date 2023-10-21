@@ -11,7 +11,7 @@ In Progress Pages
 * [Newbies Application Guide(s)-Tips for industries/fields](https://github.com/JScottMO/Prompts/wiki/Newbies-Application-Guide(s))
 * [Generative AI FAQ](https://github.com/JScottMO/Prompts/wiki/Generative-AI-FAQ)
 * [Reference Library](https://github.com/JScottMO/Prompts/wiki/Reference-Library) (Scholarly articles)
-* Wild Examples (Wild stuff that people are using this tech for). 
+* [Wild Examples](https://github.com/JScottMO/Prompts/wiki/Wild-Examples) (Wild stuff that people are using this tech for). 
 
 ***
 
