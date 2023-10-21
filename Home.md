@@ -1,4 +1,4 @@
-Prof C's repository of tips, ideas and guidance for using generative AI. 
+Prof C's repository of tips, ideas and guidance for using generative AI. For videos on some of these topics, visit [Prof'C YouTube Channel. ](https://www.youtube.com/@Prof_C)
 
 ***
 
