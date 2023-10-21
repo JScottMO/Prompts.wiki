@@ -23,3 +23,12 @@ LLMs are not good at complex math (or at least can't be trusted) because the way
 <int>More Information</int>
 
 * [“Math is hard” — if you are an LLM – and why that matters](https://garymarcus.substack.com/p/math-is-hard-if-you-are-an-llm-and)
+
+### What is the controversy about pirated books being used to train LLM? 
+
+<int>Examples to Try</int>
+* Write in the style of Douglas Adams
+* Look at the content via 
+
+<int>More Information</int>
+
