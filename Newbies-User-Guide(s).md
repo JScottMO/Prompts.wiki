@@ -21,9 +21,21 @@ Once you have a response, you can copy that response, or provide feedback. The f
 <ins>Some things to try</ins>
 * Logic puzzles: There are 100 killers in a room, someone walks in and murders one of them, how many killers are in the room? 
 
-</ins>More Information</ins>
+<ins>More Information</ins>
 
 
 
 ## MidJourney
+<ins>Background</ins>
+* Midjourney is no longer free to use (you can observe others using it for free, however). Plans range from $10/month to $120 per month. Details can be found here. 
 
+<ins>Basic usage</ins>
+* You must use Discord to access the features of MidJourney. Discord can be thought of as unified communication platform (like slack or teams), but with an orientation towards playing video games. 
+* To join the MidJourney Discord server. 
+
+<ins>Some things to try</ins>
+* Use other systems to generate a mid journey prompt. 
+* Upload an image and have it describe that image. 
+    * Use those descriptions to create new images (this is where copyright issues comes into play). 
+
+<ins>More Information</ins>
