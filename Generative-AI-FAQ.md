@@ -36,6 +36,7 @@ LLMs are not good at complex math (or at least can't be trusted) because the way
 ### How can you use ChatGPT to make Alt Tags for your images/photos? 
 
 <int> Prompts to Try </int>
-
+* describe the image as concisely as possible,  explain the context of the image. Capitalize the first letter of each sentence and end whole sentences with a period. Limit your output to 140 characters or less. 
 
 <int> More Information </int>
+* [Accessibility: Image Alt text best practices](https://help.siteimprove.com/support/solutions/articles/80000863904-accessibility-image-alt-text-best-practices)
