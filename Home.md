@@ -1,5 +1,7 @@
 Prof C's repository of tips, ideas and guidance for using generative AI. For videos on some of these topics, visit [Prof'C YouTube Channel. ](https://www.youtube.com/@Prof_C)
 
+[Scratchpad for workshops](https://docs.google.com/document/d/1PSZzfpFeXcI219y6WevDzOUvO_FCY8oCP8x8_y0Cakg/edit?usp=sharing). 
+
 ***
 
 "Completed" Pages
