@@ -27,11 +27,13 @@ LLMs are not good at complex math (or at least can't be trusted) because the way
 ### What is the controversy about pirated books being used to train LLM? 
 
 <int> Examples to Try </int>
-* Write in the style of Douglas Adams
-* Look at the content via 
+* Write in the style of Douglas Adams, etc. 
+* Ask it about content that you know is in a copyrighted book. 
 
 <int> More Information </int>
-
+* [The Battle Over Books3 Could Change AI Forever](https://www.wired.com/story/battle-over-books3/)
+* [You Just Found Out Your Book Was Used to Train AI. Now What?](https://authorsguild.org/news/you-just-found-out-your-book-was-used-to-train-ai-now-what/)
+* Search archives used to train LLMs: [Anna’s Archive](https://annas-archive.org)
 
 ### How can you use ChatGPT to make Alt Tags for your images/photos? 
 
