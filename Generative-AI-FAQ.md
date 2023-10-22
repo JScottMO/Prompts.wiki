@@ -34,6 +34,7 @@ LLMs are not good at complex math (or at least can't be trusted) because the way
 * [The Battle Over Books3 Could Change AI Forever](https://www.wired.com/story/battle-over-books3/)
 * [You Just Found Out Your Book Was Used to Train AI. Now What?](https://authorsguild.org/news/you-just-found-out-your-book-was-used-to-train-ai-now-what/)
 * Search archives used to train LLMs: [Anna’s Archive](https://annas-archive.org)
+* [‘Game of Thrones’ creator and other authors sue ChatGPT-maker OpenAI for copyright infringement](https://apnews.com/article/openai-lawsuit-authors-grisham-george-rr-martin-37f9073ab67ab25b7e6b2975b2a63bfe)
 
 ### How can you use ChatGPT to make Alt Tags for your images/photos? 
 
