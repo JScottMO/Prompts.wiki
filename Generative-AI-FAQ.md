@@ -11,6 +11,9 @@ Generative AI is a term that for any AI that generates an output, for example, t
 ### What is a Large Language Model or LLM? 
 
 
+### What sources do you recommend to keep up with this field? 
+* [TLDR AI](https://tldr.tech/ai?utm_source=tldr)
+* [One Useful Thing](https://www.oneusefulthing.org)
 
 
 ### Why does ChatGPT "make up" stuff? 
