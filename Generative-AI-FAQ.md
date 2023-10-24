@@ -22,7 +22,7 @@ LLMs are not good at complex math (or at least can't be trusted) because the way
 
 If you want to take a deep dive into this topic I recommend starting with Marcus on AI's post: [“Math is hard” — if you are an LLM – and why that matters.](https://garymarcus.substack.com/p/math-is-hard-if-you-are-an-llm-and?utm_source=post-email-title&publication_id=888615&post_id=138086370). Also note that there are plugins for ChatGPT (Wolfram Alpha and Code Interpreter) that allow ChatGPT to do a better job at math they are not perfect (see another [Marcus](https://garymarcus.substack.com/p/getting-gpt-to-work-with-external) post).
 
-<int> More Information </int>
+<int>More Information</int>
 
 
 
