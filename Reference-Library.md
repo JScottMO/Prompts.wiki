@@ -3,7 +3,9 @@ This is my reference library. For any of the articles with a summary, I have rea
 ### Generative AI and Productivity
  * 
 
-
+### Baking Bias into AI
+* [AI Has a Hotness Problem]( https://www.theatlantic.com/technology/archive/2023/10/ai-image-generation-hot-people/675750/?mc_cid=6aba461ab1&mc_eid=99f9b1925d)
+* [How it feels to be sexually objectified by an AI](https://www.technologyreview.com/2022/12/13/1064810/how-it-feels-to-be-sexually-objectified-by-an-ai/)
 
 ### Human Biases and AI
 
