@@ -1,4 +1,26 @@
 
+Political Intimidation
+* [China critic says he's the target of deepfake 'spamouflage' attack by Beijing](https://www.ctvnews.ca/canada/china-critic-says-he-s-the-target-of-deepfake-spamouflage-attack-by-beijing-1.6625954)
 
-Non-consensual Pornography. 
+Non-political Intimidation
+* [Houston-area student accused of creating 'deep fake' explicit photos of teacher, sharing them online](https://www.fox26houston.com/news/houston-area-student-accused-of-creating-deep-fake-explicit-photos-of-teacher-sharing-them-online)
+* [High Schoolers Made a Racist Deepfake of a Principal Threatening Black Students](https://www.vice.com/en/article/7kxzk9/school-principal-deepfake-racist-video)
+
+Non-consensual Pornography
 * [My Blonde GF: the experience of being deepfaked for pornography](https://www.youtube.com/watch?v=pxP7lm29YuE)
+* [The Real Implications of Fake Porn ](https://www.youtube.com/watch?v=FqzE6NOTM0g)
+* [Deepfake Porn Is Out of Control](https://www.wired.co.uk/article/deepfake-porn-is-out-of-control)
+* [Nude deepfakes flood the internet amid legislative vacuum](https://www.euractiv.com/section/data-privacy/news/nude-deepfakes-flood-the-internet-amid-legislative-vacuum/)
+
+Regulating Non-consensual Pornography
+* [Deeply Fake, Deeply Disturbing, Deeply Constitutional: Why the First Amendment Likely Protects the Creation of Pornographic Deepfakes](https://cardozolawreview.com/deeply-fake-deeply-disturbing-deeply-constitutional-why-the-first-amendment-likely-protects-the-creation-of-pornographic-deepfakes/)
+* [RECOMMENDATIONS FOR REGULATION OF DEEPFAKES IN THE U.S.: DEEPFAKE LAWS SHOULD PROTECT EVERYONE NOT ONLY PUBLIC FIGURES](https://www.ebglaw.com/assets/htmldocuments/uploads/2021/08/Reif-Fellowship-2021-Essay-2-Recommendation-for-Deepfake-Law.pdf)
+* [States Are Rushing to Regulate Deepfakes as AI Goes Mainstream](https://www.bloomberg.com/news/articles/2023-06-20/deepfake-porn-political-ads-push-states-to-curb-rampant-ai-use?embedded-checkout=true)
+
+Legal Cases
+* [Scarlett Johansson hits AI app with legal action for cloning her voice in an ad](https://www.theverge.com/2023/11/1/23942557/scarlett-johansson-ai-app-developers-lawsuit)
+
+Scamming
+* [How phone scammers are using AI to imitate voices](https://www.youtube.com/watch?v=FqzE6NOTM0g)
+* [EP Increasing Threat of Deepfake Identities](https://www.dhs.gov/sites/default/files/publications/increasing_threats_of_deepfake_identities_0.pdf)
+* [7 Red Flags to Watch for in Latest Deepfake Scam](https://bestlifeonline.com/red-flags-to-watch-for-in-latest-deepfake-scam/)
