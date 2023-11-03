@@ -20,6 +20,10 @@ Regulating Non-consensual Pornography
 Legal Cases
 * [Scarlett Johansson hits AI app with legal action for cloning her voice in an ad](https://www.theverge.com/2023/11/1/23942557/scarlett-johansson-ai-app-developers-lawsuit)
 
+FEC and Deepfakes
+* [FEC Considers Possible Restrictions on AI and Deepfakes in Campaign Ads](https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2023/08/fec-campaign-ads-ai-deepfakes-restrictions)
+* [Political Deepfakes Count as ‘Fraudulent Misrepresentation,’ Public Citizen Tells FEC](https://www.citizen.org/news/political-deepfakes-count-as-fraudulent-misrepresentation-public-citizen-tells-fec/)
+
 Scamming
 * [How phone scammers are using AI to imitate voices](https://www.youtube.com/watch?v=FqzE6NOTM0g)
 * [EP Increasing Threat of Deepfake Identities](https://www.dhs.gov/sites/default/files/publications/increasing_threats_of_deepfake_identities_0.pdf)
