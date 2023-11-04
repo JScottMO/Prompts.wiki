@@ -16,6 +16,7 @@ Regulating Non-consensual Pornography
 * [Deeply Fake, Deeply Disturbing, Deeply Constitutional: Why the First Amendment Likely Protects the Creation of Pornographic Deepfakes](https://cardozolawreview.com/deeply-fake-deeply-disturbing-deeply-constitutional-why-the-first-amendment-likely-protects-the-creation-of-pornographic-deepfakes/)
 * [RECOMMENDATIONS FOR REGULATION OF DEEPFAKES IN THE U.S.: DEEPFAKE LAWS SHOULD PROTECT EVERYONE NOT ONLY PUBLIC FIGURES](https://www.ebglaw.com/assets/htmldocuments/uploads/2021/08/Reif-Fellowship-2021-Essay-2-Recommendation-for-Deepfake-Law.pdf)
 * [States Are Rushing to Regulate Deepfakes as AI Goes Mainstream](https://www.bloomberg.com/news/articles/2023-06-20/deepfake-porn-political-ads-push-states-to-curb-rampant-ai-use?embedded-checkout=true)
+* [Sharing deepfake pornography could soon be illegal in America](https://abcnews.go.com/Politics/sharing-deepfake-pornography-illegal-america/story?id=99084399)
 
 Legal Cases
 * [Scarlett Johansson hits AI app with legal action for cloning her voice in an ad](https://www.theverge.com/2023/11/1/23942557/scarlett-johansson-ai-app-developers-lawsuit)
