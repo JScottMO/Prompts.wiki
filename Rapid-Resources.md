@@ -20,32 +20,29 @@ Most people's experience with AI:  (from Taylor Malmsheimer)
 
 ## Pre-Grade your paper using Ethan Mollick Prompt
 * Reference: [Mollic Prompt ](https://chat.openai.com/share/5b9badc8-18a5-4ec3-a264-09e623e8c495)
-	
-## 
-Example using a pdf file via claude or chatgpt (scott can provide). 
 
+## Summarize a long Article
+* Upload a pdf file, etc
 
-Round 4
-Scott: Program a robot using ChatGPT
-	-Have an example robot programed
-Tony: Generate Slogans
+## Program a robot using ChatGPT
+* 
 
-Round 5
-Scott: Make a website from a Drawing
-Tony: Red Teaming the AI
+## Make a website from a drawing
 
-Round 6
-Scott pirated data
-	Reference: [Anna’s Archive](https://annas-archive.org/) 
-Tony: How to Summarize a long article
+## Make a landing page and logos
 
-Additional questions/resources
-Create Alt Tags
+## Write in the Style of an Author you like
+* Reference: [Anna’s Archive](https://annas-archive.org/) 
+
+## Create Alt Tags
 describe the image as concisely as possible, explain the context of the image. Capitalize the first letter of each sentence and end whole sentences with a period. Limit your output to 140 characters or less.
-AI detectors are Bunk
+
+## AI detectors are Bunk
+
+## Rules for Using AI 
 
 MORE RESOURCES
-From University of Central Florida: ChatGPT Assignments to Use in Your Classroom Today (137-page book open source book of prompts): https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1097&context=oer 
+From University of Central Florida: [ChatGPT Assignments to Use in Your Classroom Today (137-page book open source book of prompts)](https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1097&context=oer ) 
 
 Insert resources from MU
 
