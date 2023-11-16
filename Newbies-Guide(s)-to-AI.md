@@ -1,3 +1,9 @@
+![from Taylor Malmsheimer, Head of Strategy, Section](https://raw.githubusercontent.com/JScottMO/Prompts/main/section.png)
+
+_from Taylor Malmsheimer, Head of Strategy, Section_
+
+
+
 ### Faculty
 <ins>Basic</ins>
 
