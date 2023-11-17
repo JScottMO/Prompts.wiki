@@ -1,3 +1,16 @@
+# Positive Uses
+
+Tools
+* [Podcast Editing via Descript](https://www.descript.com)
+* [Synthesia](https://www.synthesia.io/home)
+* [AI generated faces](https://generated.photos/faces)
+* [Rephrase Studio ](Rephrase.ai)
+
+Use Cases
+* [Challenged My AI Clone to Replace Me for 24 Hours](https://www.youtube.com/watch?v=t52Bi-ZUZjA)
+* [How we made David Beckham speak 9 languages] (https://www.youtube.com/watch?v=CF_e0kMCW2o)
+
+# Negative Uses
 
 Political Intimidation
 * [China critic says he's the target of deepfake 'spamouflage' attack by Beijing](https://www.ctvnews.ca/canada/china-critic-says-he-s-the-target-of-deepfake-spamouflage-attack-by-beijing-1.6625954)
@@ -11,6 +24,7 @@ Non-consensual Pornography
 * [The Real Implications of Fake Porn ](https://www.youtube.com/watch?v=FqzE6NOTM0g)
 * [Deepfake Porn Is Out of Control](https://www.wired.co.uk/article/deepfake-porn-is-out-of-control)
 * [Nude deepfakes flood the internet amid legislative vacuum](https://www.euractiv.com/section/data-privacy/news/nude-deepfakes-flood-the-internet-amid-legislative-vacuum/)
+* [Twitch Finally Addresses Porn Deepfakes](https://kotaku.com/twitch-deepfake-statement-atrioc-qtcinderella-pokimane-1850199352?utm_campaign=Kotaku&utm_content=1678223320&utm_medium=SocialMarketing&utm_source=twitter)
 
 Regulating Non-consensual Pornography
 * [Deeply Fake, Deeply Disturbing, Deeply Constitutional: Why the First Amendment Likely Protects the Creation of Pornographic Deepfakes](https://cardozolawreview.com/deeply-fake-deeply-disturbing-deeply-constitutional-why-the-first-amendment-likely-protects-the-creation-of-pornographic-deepfakes/)
@@ -32,3 +46,16 @@ Scamming
 * [How phone scammers are using AI to imitate voices](https://www.youtube.com/watch?v=FqzE6NOTM0g)
 * [EP Increasing Threat of Deepfake Identities](https://www.dhs.gov/sites/default/files/publications/increasing_threats_of_deepfake_identities_0.pdf)
 * [7 Red Flags to Watch for in Latest Deepfake Scam](https://bestlifeonline.com/red-flags-to-watch-for-in-latest-deepfake-scam/)
+
+# Solutions
+
+Technology
+
+
+Legislation
+
+
+Learn more
+
+* [MIT: Media Literacy in the Age of Deepfakes.](https://deepfakes.virtuality.mit.edu)
+
