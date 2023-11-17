@@ -6,6 +6,7 @@ Prof C's repository of tips, ideas and guidance for using generative AI. For vid
 
 "Completed" Pages
 * [Rules for using Generative AI](https://github.com/JScottMO/Prompts/wiki/Rules-for-using-Generative-AI)
+* [Deepfakes (Діпфейки)](https://github.com/JScottMO/Prompts/wiki/Deepfakes-(Діпфейки))
 ***
 
 In Progress Pages
