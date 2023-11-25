@@ -23,6 +23,34 @@ Once you have a response, you can copy that response, or provide feedback. The f
 <ins>More Information</ins>
 * Related Youtube Video: [Gen AI for Newbies: Claude.ai](https://www.youtube.com/watch?v=1sW8OW44S-o)
 
+## Google Bard's Youtube Extension
+<ins>Background</ins>
+* YouTube videos store a lot of information; by some accounts, YouTube is the number two search engine in the world. Some of that information can be obtained from the description or caption without watching the video, but most of the content is in the videos themselves. We know that YouTube knows a lot about the content of its videos, and now that database is opening up to us. 
+* From Google: “We’ve heard you want deeper engagement with YouTube videos. So we’re expanding the YouTube Extension to understand some video content so you can have a richer conversation with Bard about it.”
+* This tool will evolve with time and recently had a major update (Nov 23)
+* Google Bard has a number of Extensions that can be used to direct Bard to query those recourses. These can be turned on or off through the settings tab.
+
+<ins>Basic usage</ins>
+* If Bard things you are asking about a video, it will query youtube (for example, you include a youtube URL). You can force it to use Youtube for your search by adding @Youtube to the start of your query. 
+* However, it is not always accurate (double check the answers). You can ask it to provide timestamps for the facts that it provides in the response, which can help a lot. 
+
+<ins>Some things to try</ins>
+* Find most recent video or first video? 
+* Most popular in a channel
+* Summarize a video
+* Summarize points across multiple videos, ask for which video is different, which disagrees with the others. 
+* Get products mentioned in a video. For Example What kind of glue will I need?
+* Export to a table
+* How to: Use to find top voices
+* Use to find new niches
+*  Along with Google Trends this can be a powerful research tool. 
+* Clone a creator’s content (use a tool like https://ai.invideo.io ) Here is an [example of a video Prof C](https://www.youtube.com/watch?v=Ky7BRcQmh_I) made using this tool.
+* Create a table of information from a video or set of videos. 
+
+<ins>More Information</ins>
+* Related Youtube Video: https://www.youtube.com/watch?v=g5W5WqiJdjg&t=620
+
+
 
 ## MidJourney
 <ins>Background</ins>
@@ -38,7 +66,6 @@ Once you have a response, you can copy that response, or provide feedback. The f
     * Use those descriptions to create new images (this is where copyright issues comes into play). 
 * Use LLMs (such as Bard, ChatGPT and Claude) to generate the meta tags for your images (here are some [best practices](https://help.siteimprove.com/support/solutions/articles/80000863904-accessibility-image-alt-text-best-practices)). And here is a prompt that would work well:
 * upload a copyrighted image/photo and ask MidJourney to describe the image. Then generate new images/photos from descriptions. (See why creators tend not to like Gen AI). 
-
 
 <ins>More Information</ins>
 * Related Youtube Video:
