@@ -6,11 +6,11 @@ Prof C's repository of tips, ideas and guidance for using generative AI. For vid
 
 "Completed" Pages
 * [Rules for using Generative AI](https://github.com/JScottMO/Prompts/wiki/Rules-for-using-Generative-AI)
+* [Newbies Guide to AI](https://github.com/JScottMO/Prompts/wiki/Newbies-Guide-to-AI)
 * [Deepfakes (Діпфейки)](https://github.com/JScottMO/Prompts/wiki/Deepfakes-(Діпфейки))
 ***
 
 In Progress Pages
-* [Newbies User Guide(s)-How tos for various systems](https://github.com/JScottMO/Prompts/wiki/Newbies-User-Guide(s))
 * [Newbies Application Guide(s)-Tips for industries/fields](https://github.com/JScottMO/Prompts/wiki/Newbies-Application-Guide(s))
 * [Generative AI FAQ](https://github.com/JScottMO/Prompts/wiki/Generative-AI-FAQ)
 * [Reference Library](https://github.com/JScottMO/Prompts/wiki/Reference-Library) (Scholarly articles)
