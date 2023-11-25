@@ -47,9 +47,13 @@ Once you have a response, you can copy that response, or provide feedback. The f
 * Clone a creator’s content (use a tool like https://ai.invideo.io ) Here is an [example of a video Prof C](https://www.youtube.com/watch?v=Ky7BRcQmh_I) made using this tool.
 * Create a table of information from a video or set of videos. 
 
+<ins>Questions raised by this new tool</ins>
+*  Impact on Creators. Will google limit to make sure creators keep on creating? Or will it drive traffic?
+*  How will it affect out-of-channel channel monetization ? See this article: [Bard can now watch YouTube videos for you](https://www.theverge.com/2023/11/22/23972636/bard-youtube-extension-update-search-video-content)
+*  Can this be used to bypass age-gated filters? The official statement by Google, “We believe Bard can be a helpful tool for teens when they need a little extra inspiration and motivation on their ideas, hobbies, and plans, or when they want to better understand topics quickly in a style that works for them. Whether it's learning homework concepts or getting support through big milestones like applying to their first job or preparing for college, Bard can help.”
+
 <ins>More Information</ins>
 * Related Youtube Video: https://www.youtube.com/watch?v=g5W5WqiJdjg&t=620
-
 
 
 ## MidJourney
