@@ -10,6 +10,11 @@ Prof C's repository of tips, ideas and guidance for using generative AI. For vid
 * [Deepfakes (Діпфейки)](https://github.com/JScottMO/Prompts/wiki/Deepfakes-(Діпфейки))
 ***
 
+Industry Specific Pages
+
+
+***
+
 In Progress Pages
 * [Newbies Application Guide(s)-Tips for industries/fields](https://github.com/JScottMO/Prompts/wiki/Newbies-Application-Guide(s))
 * [Generative AI FAQ](https://github.com/JScottMO/Prompts/wiki/Generative-AI-FAQ)
