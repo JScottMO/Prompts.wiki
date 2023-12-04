@@ -1,7 +1,7 @@
 # Examples
-[You Won’t Believe What Obama Says In This Video!](https://www.youtube.com/watch?v=wq-kmFCrF5Q) (YouTube: Buzzfeed)
-[DeepTomCruise Tiktok Breakdown](https://www.youtube.com/watch?v=wq-kmFCrF5Q) (Youtube: VFXChris Ume)
-
+* [You Won’t Believe What Obama Says In This Video!](https://www.youtube.com/watch?v=wq-kmFCrF5Q)
+* [DeepTomCruise Tiktok Breakdown](https://www.youtube.com/watch?v=wq-kmFCrF5Q) (Youtube: VFXChris Ume)
+* [Jill Biden Deepfake](https://twitter.com/MericasFunniest/status/1715277968031822082)
 <ins>Prof C Hedgehog example</ins>
 * Original Audio
 * Altered Versions
